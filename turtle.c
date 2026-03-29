@@ -50,11 +50,5 @@ void render(void) {
 }
 
 int main(void) {
-    mark();
-    forward();
-    backward();
-    unmark();
-    forward();
-    render();
     return 0;
 }
